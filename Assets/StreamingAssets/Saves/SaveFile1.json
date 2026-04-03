@@ -1,0 +1,1486 @@
+{
+  "Worlds": {
+    "$type": "System.Collections.Generic.List`1[[Newtonsoft.Json.Linq.JObject, Newtonsoft.Json]], mscorlib",
+    "$values": [
+      {
+        "Name": "Kepler B",
+        "Current Position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Simulated Position": [
+          1729.4491,
+          1884.83167,
+          0.0
+        ],
+        "Simulated Velocity": [
+          -25.9601517,
+          23.2799969,
+          0.0
+        ]
+      },
+      {
+        "Name": "Sun",
+        "Current Position": [
+          -1727.90735,
+          -1722.73547,
+          0.0
+        ],
+        "Simulated Position": [
+          1.54177988,
+          162.096222,
+          0.0
+        ],
+        "Simulated Velocity": [
+          0.0519210175,
+          0.02144041,
+          0.0
+        ]
+      }
+    ]
+  },
+  "Entity Manager": {
+    "Entities": [
+      {
+        "Name": "Pawn",
+        "Faction": "Player",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            14,
+            18,
+            0
+          ]
+        },
+        "Properties": {
+          "PathfindingProperty": {},
+          "WorkerProperty": {},
+          "DraftProperty": {}
+        }
+      },
+      {
+        "Name": "Pawn",
+        "Faction": "Player",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            3,
+            32,
+            0
+          ]
+        },
+        "Properties": {
+          "PathfindingProperty": {},
+          "WorkerProperty": {},
+          "DraftProperty": {}
+        }
+      },
+      {
+        "Name": "Pawn",
+        "Faction": "Player",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            22,
+            28,
+            0
+          ]
+        },
+        "Properties": {
+          "PathfindingProperty": {},
+          "WorkerProperty": {},
+          "DraftProperty": {}
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            23,
+            26,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            41,
+            36,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            0,
+            24,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            16,
+            48,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            31,
+            31,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            20,
+            38,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            11,
+            32,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            31,
+            11,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            36,
+            4,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            35,
+            35,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Down",
+          "Location": [
+            8,
+            3,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Down",
+          "Location": [
+            32,
+            27,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Down",
+          "Location": [
+            10,
+            20,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Down",
+          "Location": [
+            42,
+            22,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Down",
+          "Location": [
+            25,
+            33,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Down",
+          "Location": [
+            25,
+            1,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Down",
+          "Location": [
+            13,
+            15,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Down",
+          "Location": [
+            5,
+            44,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Down",
+          "Location": [
+            11,
+            7,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Down",
+          "Location": [
+            12,
+            14,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Right",
+          "Location": [
+            29,
+            38,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Right",
+          "Location": [
+            31,
+            0,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Right",
+          "Location": [
+            19,
+            8,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Right",
+          "Location": [
+            13,
+            11,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Right",
+          "Location": [
+            41,
+            9,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Right",
+          "Location": [
+            10,
+            41,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Right",
+          "Location": [
+            2,
+            16,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Right",
+          "Location": [
+            46,
+            19,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Right",
+          "Location": [
+            9,
+            45,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Right",
+          "Location": [
+            8,
+            39,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Left",
+          "Location": [
+            45,
+            11,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Left",
+          "Location": [
+            25,
+            18,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Left",
+          "Location": [
+            44,
+            16,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Left",
+          "Location": [
+            31,
+            41,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Left",
+          "Location": [
+            2,
+            26,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Left",
+          "Location": [
+            0,
+            45,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Left",
+          "Location": [
+            18,
+            6,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Left",
+          "Location": [
+            32,
+            48,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Left",
+          "Location": [
+            43,
+            38,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Left",
+          "Location": [
+            48,
+            1,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Forward",
+          "Location": [
+            8,
+            26,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Forward",
+          "Location": [
+            12,
+            36,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Forward",
+          "Location": [
+            43,
+            39,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Forward",
+          "Location": [
+            22,
+            3,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Forward",
+          "Location": [
+            25,
+            24,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Forward",
+          "Location": [
+            20,
+            45,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Forward",
+          "Location": [
+            39,
+            22,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Forward",
+          "Location": [
+            4,
+            8,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Forward",
+          "Location": [
+            15,
+            45,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Forward",
+          "Location": [
+            8,
+            35,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Wood Logs",
+        "Faction": "Player",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            13,
+            21,
+            0
+          ]
+        },
+        "Properties": {}
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            1,
+            32,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            38,
+            18,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            18,
+            47,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            4,
+            6,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            38,
+            35,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            38,
+            24,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            38,
+            38,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            10,
+            30,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "None",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            40,
+            38,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "Player",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            10,
+            24,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Tree",
+        "Faction": "Player",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            15,
+            25,
+            0
+          ]
+        },
+        "Properties": {
+          "DeconstructionProperty": {
+            "Job ID": "",
+            "Job Faction": "",
+            "Haul": false,
+            "Destroy": false
+          }
+        }
+      },
+      {
+        "Name": "Wood Logs",
+        "Faction": "Player",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Back",
+          "Location": [
+            15,
+            17,
+            0
+          ]
+        },
+        "Properties": {}
+      }
+    ]
+  },
+  "Player Manager": {
+    "Relative Body": "Kepler B",
+    "Position": [
+      -40.33512,
+      -8.148197,
+      -49.8940239
+    ],
+    "Current Pitch": 79.99999,
+    "Current Yaw": -985.0
+  }
+}

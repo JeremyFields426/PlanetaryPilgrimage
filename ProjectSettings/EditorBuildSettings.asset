@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainScene.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/ConfigurationEditor.unity
+    guid: 62e9b60a1f5f57349a0217c7c68fe206
+  - enabled: 1
+    path: Assets/Scenes/SolarSystemEditor.unity
+    guid: 0d3343814e8c4574090c67be6443e2d7
+  - enabled: 1
+    path: Assets/Scenes/BlueprintsEditor.unity
+    guid: 219b3cea33e2fcc45a185f710521a2e9
+  - enabled: 1
+    path: Assets/Scenes/GameLoadingScreen.unity
+    guid: 81100801784b8fa4e9fa6263d4039e6f
+  m_configObjects: {}

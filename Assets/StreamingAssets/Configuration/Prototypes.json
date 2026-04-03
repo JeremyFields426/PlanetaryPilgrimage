@@ -1,0 +1,2424 @@
+{
+  "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[Prototype, Assembly-CSharp]], mscorlib",
+  "Kepler B": {
+    "$type": "WorldPrototype, Assembly-CSharp",
+    "Size": 50,
+    "SurfaceGravity": 10.0,
+    "InitialVelocity": 34.0,
+    "StartOrbitDistance": 2500.0,
+    "StartOrbitDegrees": 0.0,
+    "OrbitTarget": "Sun",
+    "EmitsLight": false,
+    "IsStartingWorld": true,
+    "Factions": {
+      "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+      "$values": [
+        "Player",
+        "The Assassins"
+      ]
+    },
+    "Nature": {
+      "$type": "System.Collections.Generic.List`1[[WorldNatureData, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "WorldNatureData, Assembly-CSharp",
+          "EntityName": "Tree",
+          "Count": 20
+        }
+      ]
+    },
+    "Name": "Kepler B",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "FactionManagerPrototype": {
+        "$type": "FactionManagerPrototype, Assembly-CSharp",
+        "EnemiesPerRaid": 1,
+        "TimeBetweenRaidsSec": 150.0
+      }
+    },
+    "Radius": 25.0,
+    "Mass": 6.25E+07
+  },
+  "Sun": {
+    "$type": "WorldPrototype, Assembly-CSharp",
+    "Size": 500,
+    "SurfaceGravity": 50.0,
+    "InitialVelocity": 0.0,
+    "StartOrbitDistance": 0.0,
+    "StartOrbitDegrees": 0.0,
+    "OrbitTarget": "",
+    "EmitsLight": true,
+    "IsStartingWorld": false,
+    "Factions": {
+      "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+      "$values": []
+    },
+    "Nature": {
+      "$type": "System.Collections.Generic.List`1[[WorldNatureData, Assembly-CSharp]], mscorlib",
+      "$values": []
+    },
+    "Name": "Sun",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib"
+    },
+    "Radius": 250.0,
+    "Mass": 3.125E+10
+  },
+  "Wood Logs": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "WoodLogs",
+    "Size": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": false,
+    "CanClimb": false,
+    "Information": "",
+    "Name": "Wood Logs",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "InventoryPrototype": {
+        "$type": "InventoryPrototype, Assembly-CSharp",
+        "Category": "Materials",
+        "RootParentName": "",
+        "GroundParentName": ""
+      },
+      "TransportPrototype": {
+        "$type": "TransportPrototype, Assembly-CSharp",
+        "TransportActionName": "Haul",
+        "TransportJobVerbPrefix": "Hauling",
+        "TransportIcon": "HaulIcon",
+        "PickupActionName": "Pick up",
+        "PickupJobVerbPrefix": "Grabbing",
+        "PickupIcon": "PickupIcon",
+        "PickupSound": "PickupSound",
+        "DropSound": "PickupSound"
+      }
+    }
+  },
+  "Pawn": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "Pawn",
+    "Size": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": false,
+    "CanClimb": false,
+    "Information": "",
+    "Name": "Pawn",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "PathfindingPrototype": {
+        "$type": "PathfindingPrototype, Assembly-CSharp",
+        "Speed": 3.0,
+        "FootstepsSound": "FootstepsSound",
+        "IdleAnimationName": "Idle",
+        "WalkAnimationName": "Walk"
+      },
+      "WorkerPrototype": {
+        "$type": "WorkerPrototype, Assembly-CSharp"
+      },
+      "DraftPrototype": {
+        "$type": "DraftPrototype, Assembly-CSharp",
+        "DraftActionName": "Draft",
+        "DraftIcon": "DraftIcon",
+        "DraftSound": "DraftSound",
+        "UndraftActionName": "Undraft",
+        "UndraftIcon": "UndraftIcon",
+        "UndraftSound": "DraftSound"
+      },
+      "StockpilePrototype": {
+        "$type": "StockpilePrototype, Assembly-CSharp",
+        "IsRetrievable": false,
+        "IsStorable": false,
+        "CanEquip": true,
+        "DropActionName": "Drop",
+        "DropIcon": "DropIcon",
+        "StorageInformation": {
+          "$type": "System.Collections.Generic.List`1[[StorageInformation, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "StorageInformation, Assembly-CSharp",
+              "InventoryName": "Sword",
+              "MaxInventoryCount": 1,
+              "EquipActionName": "Equip",
+              "EquipIcon": "EquipIcon",
+              "SheathActionName": "Sheath",
+              "SheathIcon": "SheathIcon",
+              "MustEquip": false,
+              "CarryBoneName": "CarrySwordParent",
+              "EquippedBoneName": "EquippedSwordParent",
+              "PawnIdleAnimationName": "IdleSword",
+              "PawnWalkAnimationName": "WalkSword"
+            },
+            {
+              "$type": "StorageInformation, Assembly-CSharp",
+              "InventoryName": "Wood Logs",
+              "MaxInventoryCount": 0,
+              "EquipActionName": "",
+              "EquipIcon": "",
+              "SheathActionName": "",
+              "SheathIcon": "",
+              "MustEquip": true,
+              "CarryBoneName": "CarryLogsParent",
+              "EquippedBoneName": "CarryLogsParent",
+              "PawnIdleAnimationName": "IdleCarry",
+              "PawnWalkAnimationName": "WalkCarry"
+            },
+            {
+              "$type": "StorageInformation, Assembly-CSharp",
+              "InventoryName": "Bow",
+              "MaxInventoryCount": 1,
+              "EquipActionName": "Equip",
+              "EquipIcon": "EquipIcon",
+              "SheathActionName": "Sheath",
+              "SheathIcon": "SheathIcon",
+              "MustEquip": false,
+              "CarryBoneName": "CarryBowParent",
+              "EquippedBoneName": "EquippedBowParent",
+              "PawnIdleAnimationName": "IdleBow",
+              "PawnWalkAnimationName": "WalkBow"
+            },
+            {
+              "$type": "StorageInformation, Assembly-CSharp",
+              "InventoryName": "Arrows",
+              "MaxInventoryCount": 10,
+              "EquipActionName": "",
+              "EquipIcon": "",
+              "SheathActionName": "",
+              "SheathIcon": "",
+              "MustEquip": false,
+              "CarryBoneName": "CarryArrowsParent",
+              "EquippedBoneName": "",
+              "PawnIdleAnimationName": "",
+              "PawnWalkAnimationName": ""
+            },
+            {
+              "$type": "StorageInformation, Assembly-CSharp",
+              "InventoryName": "Pistol",
+              "MaxInventoryCount": 1,
+              "EquipActionName": "Equip",
+              "EquipIcon": "EquipIcon",
+              "SheathActionName": "Sheath",
+              "SheathIcon": "SheathIcon",
+              "MustEquip": false,
+              "CarryBoneName": "CarryPistolParent",
+              "EquippedBoneName": "EquippedPistolParent",
+              "PawnIdleAnimationName": "IdlePistol",
+              "PawnWalkAnimationName": "WalkPistol"
+            },
+            {
+              "$type": "StorageInformation, Assembly-CSharp",
+              "InventoryName": "9mm Bullets",
+              "MaxInventoryCount": 10,
+              "EquipActionName": "",
+              "EquipIcon": "",
+              "SheathActionName": "",
+              "SheathIcon": "",
+              "MustEquip": false,
+              "CarryBoneName": "",
+              "EquippedBoneName": "",
+              "PawnIdleAnimationName": "",
+              "PawnWalkAnimationName": ""
+            }
+          ]
+        }
+      },
+      "HealthPrototype": {
+        "$type": "HealthPrototype, Assembly-CSharp",
+        "CheckupActionName": "Checkup",
+        "CheckupIcon": "CheckupIcon",
+        "DeathAnimationName": "Death",
+        "MaxHealthColor": [
+          0.0,
+          1.0,
+          0.0,
+          0.5019608
+        ],
+        "ThreeQuarterHealthColor": [
+          1.0,
+          1.0,
+          0.0,
+          0.5019608
+        ],
+        "HalfHealthColor": [
+          1.0,
+          0.647058845,
+          0.0,
+          0.5019608
+        ],
+        "QuarterHealthColor": [
+          1.0,
+          0.0,
+          0.0,
+          0.5019608
+        ],
+        "ZeroHealthColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.5019608
+        ],
+        "BodyParts": {
+          "$type": "System.Collections.Generic.List`1[[BodyPartPrototype, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Head",
+              "MaxHealth": 25.0,
+              "BodyPartOverlayName": "HeadOverlay",
+              "HitChance": 1.5,
+              "ParentBodyPartName": "Neck",
+              "PairedBodyPartName": "",
+              "IsCritical": true
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Neck",
+              "MaxHealth": 25.0,
+              "BodyPartOverlayName": "NeckOverlay",
+              "HitChance": 1.5,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "",
+              "IsCritical": true
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Chest",
+              "MaxHealth": 50.0,
+              "BodyPartOverlayName": "ChestOverlay",
+              "HitChance": 15.0,
+              "ParentBodyPartName": "",
+              "PairedBodyPartName": "",
+              "IsCritical": true
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Shoulder",
+              "MaxHealth": 30.0,
+              "BodyPartOverlayName": "RShoulderOverlay",
+              "HitChance": 2.0,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Shoulder",
+              "MaxHealth": 30.0,
+              "BodyPartOverlayName": "LShoulderOverlay",
+              "HitChance": 2.0,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Upper Arm",
+              "MaxHealth": 30.0,
+              "BodyPartOverlayName": "RUpperArmOverlay",
+              "HitChance": 10.0,
+              "ParentBodyPartName": "Right Shoulder",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Upper Arm",
+              "MaxHealth": 30.0,
+              "BodyPartOverlayName": "LUpperArmOverlay",
+              "HitChance": 10.0,
+              "ParentBodyPartName": "Left Shoulder",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Forearm",
+              "MaxHealth": 30.0,
+              "BodyPartOverlayName": "RForearmOverlay",
+              "HitChance": 10.0,
+              "ParentBodyPartName": "Right Upper Arm",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Forearm",
+              "MaxHealth": 30.0,
+              "BodyPartOverlayName": "LForearmOverlay",
+              "HitChance": 10.0,
+              "ParentBodyPartName": "Left Upper Arm",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Hand",
+              "MaxHealth": 20.0,
+              "BodyPartOverlayName": "RHandOverlay",
+              "HitChance": 1.0,
+              "ParentBodyPartName": "Right Forearm",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Hand",
+              "MaxHealth": 20.0,
+              "BodyPartOverlayName": "LHandOverlay",
+              "HitChance": 1.0,
+              "ParentBodyPartName": "Left Forearm",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Upper Leg",
+              "MaxHealth": 30.0,
+              "BodyPartOverlayName": "RUpperLegOverlay",
+              "HitChance": 10.0,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Upper Leg",
+              "MaxHealth": 30.0,
+              "BodyPartOverlayName": "LUpperLegOverlay",
+              "HitChance": 10.0,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Lower Leg",
+              "MaxHealth": 30.0,
+              "BodyPartOverlayName": "RLowerLegOverlay",
+              "HitChance": 10.0,
+              "ParentBodyPartName": "Right Upper Leg",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Lower Leg",
+              "MaxHealth": 30.0,
+              "BodyPartOverlayName": "LLowerLegOverlay",
+              "HitChance": 10.0,
+              "ParentBodyPartName": "Left Upper Leg",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Foot",
+              "MaxHealth": 25.0,
+              "BodyPartOverlayName": "RFootOverlay",
+              "HitChance": 1.0,
+              "ParentBodyPartName": "Right Lower Leg",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Foot",
+              "MaxHealth": 25.0,
+              "BodyPartOverlayName": "LFootOverlay",
+              "HitChance": 1.0,
+              "ParentBodyPartName": "Left Lower Leg",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Spine",
+              "MaxHealth": 25.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 2.5,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "",
+              "IsCritical": true
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Thumb",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Right Hand",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Index Finger",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Right Hand",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Middle Finger",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Right Hand",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Ring Finger",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Right Hand",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Pinky Finger",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Right Hand",
+              "PairedBodyPartName": "",
+              "IsCritical": true
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Thumb",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Left Hand",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Index Finger ",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Left Hand",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Middle Finger",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Left Hand",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Ring Finger",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Left Hand",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Pinky Finger",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Left Hand",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Big Toe",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Right Foot",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Index Toe",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Right Foot",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Middle Toe",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Right Foot",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Ring Toe",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Right Foot",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Pinky Toe",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Right Foot",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Big Toe",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Left Foot",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Index Toe",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Left Foot",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Middle Toe",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Left Foot",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Ring Toe",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Left Foot",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Pinky Toe",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.1,
+              "ParentBodyPartName": "Left Foot",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Eye",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.5,
+              "ParentBodyPartName": "Head",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Eye",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.5,
+              "ParentBodyPartName": "Head",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Ear",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.5,
+              "ParentBodyPartName": "Head",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Ear",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 0.5,
+              "ParentBodyPartName": "Head",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Jaw",
+              "MaxHealth": 20.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 1.0,
+              "ParentBodyPartName": "Head",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Brain",
+              "MaxHealth": 10.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 1.0,
+              "ParentBodyPartName": "Head",
+              "PairedBodyPartName": "",
+              "IsCritical": true
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Heart",
+              "MaxHealth": 15.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 2.0,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "",
+              "IsCritical": true
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Liver",
+              "MaxHealth": 20.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 2.5,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Lung",
+              "MaxHealth": 20.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 2.5,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "Left Lung",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Lung",
+              "MaxHealth": 20.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 2.5,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "Right Lung",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Right Kidney",
+              "MaxHealth": 20.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 1.5,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Left Kidney",
+              "MaxHealth": 20.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 1.5,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "Right Kidney",
+              "IsCritical": false
+            },
+            {
+              "$type": "BodyPartPrototype, Assembly-CSharp",
+              "BodyPartName": "Stomach",
+              "MaxHealth": 20.0,
+              "BodyPartOverlayName": "",
+              "HitChance": 2.5,
+              "ParentBodyPartName": "Chest",
+              "PairedBodyPartName": "",
+              "IsCritical": false
+            }
+          ]
+        }
+      },
+      "FightOrFlightPrototype": {
+        "$type": "FightOrFlightPrototype, Assembly-CSharp",
+        "FleeTargetAtHealth": 0.0
+      }
+    }
+  },
+  "Stone Wall": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "StoneWall",
+    "Size": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": true,
+    "BlocksTravel": true,
+    "CanClimb": false,
+    "Information": "",
+    "Name": "Stone Wall",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "ConstructionPrototype": {
+        "$type": "ConstructionPrototype, Assembly-CSharp",
+        "ActionName": "Build",
+        "JobVerbPrefix": "Building",
+        "ConstructionIcon": "BuildIcon",
+        "ConstructionSound": "BuildSound",
+        "TimeToCompleteSec": 5,
+        "CompleteSound": "CompleteSound",
+        "AssociatedSkill": "",
+        "ExperienceGained": 25,
+        "RequiredMaterials": {
+          "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "WorkMaterial, Assembly-CSharp",
+              "Name": "Wood Logs",
+              "Count": 5
+            }
+          ]
+        },
+        "ConstructionTables": {
+          "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+          "$values": [
+            "Architect Table"
+          ]
+        }
+      }
+    }
+  },
+  "Tree": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "Tree",
+    "Size": [
+      2.0,
+      2.0,
+      3.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": true,
+    "CanClimb": false,
+    "Information": "Used for obtaining wood.",
+    "Name": "Tree",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "DeconstructionPrototype": {
+        "$type": "DeconstructionPrototype, Assembly-CSharp",
+        "ActionName": "Chop",
+        "JobVerbPrefix": "Chopping",
+        "DeconstructionIcon": "ChopIcon",
+        "ActionSound": "ChopSound",
+        "InventoryName": "Wood Logs",
+        "InventoryCount": 20,
+        "DeconstructionAnimation": "Chop Tree",
+        "TimeToCompleteSec": 5,
+        "CompleteSound": "TreeFellSound",
+        "AssociatedSkill": "",
+        "ExperienceGained": 25
+      }
+    }
+  },
+  "Wood Stockpile": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "WoodStockpile",
+    "Size": [
+      2.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": true,
+    "CanClimb": false,
+    "Information": "Used for storing different types of wood logs.",
+    "Name": "Wood Stockpile",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "StockpilePrototype": {
+        "$type": "StockpilePrototype, Assembly-CSharp",
+        "IsRetrievable": true,
+        "IsStorable": true,
+        "CanEquip": false,
+        "DropActionName": "",
+        "DropIcon": "DropIcon",
+        "StorageInformation": {
+          "$type": "System.Collections.Generic.List`1[[StorageInformation, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "StorageInformation, Assembly-CSharp",
+              "InventoryName": "Wood Logs",
+              "MaxInventoryCount": 0,
+              "EquipActionName": null,
+              "EquipIcon": null,
+              "SheathActionName": null,
+              "SheathIcon": null,
+              "MustEquip": false,
+              "CarryBoneName": "",
+              "EquippedBoneName": null,
+              "PawnIdleAnimationName": null,
+              "PawnWalkAnimationName": null
+            }
+          ]
+        }
+      },
+      "InventoryDisplayPrototype": {
+        "$type": "InventoryDisplayPrototype, Assembly-CSharp",
+        "ItemSize": 0.2,
+        "ItemHorizontalCount": 3,
+        "ItemVerticalCount": 4,
+        "ItemVerticalSpacing": 0.0,
+        "ItemHorizontalSpacing": 0.05,
+        "ItemStartPosition": [
+          0.0,
+          0.25,
+          -0.25
+        ],
+        "DropIcon": "DropIcon"
+      },
+      "ConstructionPrototype": {
+        "$type": "ConstructionPrototype, Assembly-CSharp",
+        "ActionName": "Build",
+        "JobVerbPrefix": "Building",
+        "ConstructionIcon": "BuildIcon",
+        "ConstructionSound": "BuildSound",
+        "TimeToCompleteSec": 5,
+        "CompleteSound": "CompleteSound",
+        "AssociatedSkill": "",
+        "ExperienceGained": 25,
+        "RequiredMaterials": {
+          "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "WorkMaterial, Assembly-CSharp",
+              "Name": "Wood Logs",
+              "Count": 20
+            }
+          ]
+        },
+        "ConstructionTables": {
+          "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+          "$values": [
+            "Architect Table"
+          ]
+        }
+      }
+    }
+  },
+  "Architect Table": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "ArchitectTable",
+    "Size": [
+      2.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": true,
+    "CanClimb": false,
+    "Information": "Used for furniture, defenses, structures, and other benches.",
+    "Name": "Architect Table",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "TableDisplayPrototype": {
+        "$type": "TableDisplayPrototype, Assembly-CSharp",
+        "TableType": "Construction",
+        "ItemSize": 0.25,
+        "ItemHorizontalCount": 3,
+        "ItemVerticalCount": 3,
+        "ItemVerticalSpacing": 0.075,
+        "ItemHorizontalSpacing": 0.075,
+        "ItemStartX": -0.325,
+        "ItemStartY": 0.325,
+        "ItemStartZ": 0.6875,
+        "ItemDisplayInfo": {
+          "$type": "System.Collections.Generic.List`1[[ItemDisplayInfo, Assembly-CSharp]], mscorlib",
+          "$values": []
+        }
+      },
+      "ConstructionPrototype": {
+        "$type": "ConstructionPrototype, Assembly-CSharp",
+        "ActionName": "Build",
+        "JobVerbPrefix": "Building",
+        "ConstructionIcon": "BuildIcon",
+        "ConstructionSound": "BuildSound",
+        "TimeToCompleteSec": 5,
+        "CompleteSound": "CompleteSound",
+        "AssociatedSkill": "",
+        "ExperienceGained": 25,
+        "RequiredMaterials": {
+          "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "WorkMaterial, Assembly-CSharp",
+              "Name": "Wood Logs",
+              "Count": 10
+            }
+          ]
+        },
+        "ConstructionTables": {
+          "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+          "$values": [
+            "Architect Table"
+          ]
+        }
+      }
+    }
+  },
+  "Workbench": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "Workbench",
+    "Size": [
+      3.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": true,
+    "CanClimb": false,
+    "Information": "Used for crafting weapons, armor, and ammuntion.",
+    "Name": "Workbench",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "TableDisplayPrototype": {
+        "$type": "TableDisplayPrototype, Assembly-CSharp",
+        "TableType": "Recipe",
+        "ItemSize": 0.25,
+        "ItemHorizontalCount": 3,
+        "ItemVerticalCount": 3,
+        "ItemVerticalSpacing": 0.075,
+        "ItemHorizontalSpacing": 0.075,
+        "ItemStartX": -0.325,
+        "ItemStartY": 0.325,
+        "ItemStartZ": 0.6875,
+        "ItemDisplayInfo": {
+          "$type": "System.Collections.Generic.List`1[[ItemDisplayInfo, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "ItemDisplayInfo, Assembly-CSharp",
+              "ItemName": "Bow",
+              "RootParentName": "Parent",
+              "DisplayParentName": "DisplayParent"
+            },
+            {
+              "$type": "ItemDisplayInfo, Assembly-CSharp",
+              "ItemName": "Sword",
+              "RootParentName": "Parent",
+              "DisplayParentName": "DisplayParent"
+            },
+            {
+              "$type": "ItemDisplayInfo, Assembly-CSharp",
+              "ItemName": "Pistol",
+              "RootParentName": "Parent",
+              "DisplayParentName": "DisplayParent"
+            }
+          ]
+        }
+      },
+      "ConstructionPrototype": {
+        "$type": "ConstructionPrototype, Assembly-CSharp",
+        "ActionName": "Build",
+        "JobVerbPrefix": "Building",
+        "ConstructionIcon": "BuildIcon",
+        "ConstructionSound": "BuildSound",
+        "TimeToCompleteSec": 5,
+        "CompleteSound": "CompleteSound",
+        "AssociatedSkill": "",
+        "ExperienceGained": 25,
+        "RequiredMaterials": {
+          "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "WorkMaterial, Assembly-CSharp",
+              "Name": "Wood Logs",
+              "Count": 10
+            }
+          ]
+        },
+        "ConstructionTables": {
+          "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+          "$values": [
+            "Architect Table"
+          ]
+        }
+      }
+    }
+  },
+  "Ladder": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "Ladder",
+    "Size": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": true,
+    "BlocksTravel": false,
+    "CanClimb": true,
+    "Information": "Used for climbing surfaces.",
+    "Name": "Ladder",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "ConstructionPrototype": {
+        "$type": "ConstructionPrototype, Assembly-CSharp",
+        "ActionName": "Build",
+        "JobVerbPrefix": "Building",
+        "ConstructionIcon": "BuildIcon",
+        "ConstructionSound": "BuildSound",
+        "TimeToCompleteSec": 5,
+        "CompleteSound": "CompleteSound",
+        "AssociatedSkill": "",
+        "ExperienceGained": 25,
+        "RequiredMaterials": {
+          "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "WorkMaterial, Assembly-CSharp",
+              "Name": "Wood Logs",
+              "Count": 5
+            }
+          ]
+        },
+        "ConstructionTables": {
+          "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+          "$values": [
+            "Architect Table"
+          ]
+        }
+      }
+    }
+  },
+  "Wooden Door": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "Door",
+    "Size": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": false,
+    "CanClimb": false,
+    "Information": "",
+    "Name": "Wooden Door",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "ConstructionPrototype": {
+        "$type": "ConstructionPrototype, Assembly-CSharp",
+        "ActionName": "Build",
+        "JobVerbPrefix": "Building",
+        "ConstructionIcon": "BuildIcon",
+        "ConstructionSound": "BuildSound",
+        "TimeToCompleteSec": 5,
+        "CompleteSound": "CompleteSound",
+        "AssociatedSkill": "",
+        "ExperienceGained": 25,
+        "RequiredMaterials": {
+          "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "WorkMaterial, Assembly-CSharp",
+              "Name": "Wood Logs",
+              "Count": 10
+            }
+          ]
+        },
+        "ConstructionTables": {
+          "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+          "$values": [
+            "Architect Table"
+          ]
+        }
+      },
+      "DoorPrototype": {
+        "$type": "DoorPrototype, Assembly-CSharp",
+        "OpenAnimation": "Open Door",
+        "CloseAnimation": "Close Door",
+        "HoldOpenIcon": "HoldOpenIcon",
+        "HoldClosedIcon": "HoldClosedIcon",
+        "DoorSound": "DoorSound",
+        "TimeToOpen": 1.25,
+        "TimeToClose": 1.25,
+        "TimeToAutoClose": 1.25
+      }
+    }
+  },
+  "Sword": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "Sword",
+    "Size": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": false,
+    "CanClimb": false,
+    "Information": "Used for slaying enemies.",
+    "Name": "Sword",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "TransportPrototype": {
+        "$type": "TransportPrototype, Assembly-CSharp",
+        "TransportActionName": "Haul",
+        "TransportJobVerbPrefix": "Hauling",
+        "TransportIcon": "HaulIcon",
+        "PickupActionName": "Pick Up",
+        "PickupJobVerbPrefix": "Picking Up",
+        "PickupIcon": "PickupIcon",
+        "PickupSound": "PickupSound",
+        "DropSound": "PickupSound"
+      },
+      "InventoryPrototype": {
+        "$type": "InventoryPrototype, Assembly-CSharp",
+        "Category": "Weapon",
+        "RootParentName": "Parent",
+        "GroundParentName": "GroundParent"
+      },
+      "MeleeWeaponPrototype": {
+        "$type": "MeleeWeaponPrototype, Assembly-CSharp",
+        "AttackDistance": 2.0,
+        "AttackSpeedSec": 3.5,
+        "AttackDamage": 20,
+        "AttackAnimationName": "AttackSword",
+        "MissSound": "SwordMissSound",
+        "HitSound": "SwordHitSound",
+        "AssociatedSkill": "",
+        "ExperienceGained": 25
+      }
+    }
+  },
+  "Craft Sword": {
+    "$type": "Recipe, Assembly-CSharp",
+    "ActionName": "Craft",
+    "JobVerbPrefix": "Crafting",
+    "CraftingIcon": "CraftIcon",
+    "TimeToCompleteSec": 5,
+    "AssociatedSkill": "",
+    "ExperienceGained": 25,
+    "CraftSound": "CraftSound",
+    "CompleteSound": "CompleteSound",
+    "Inputs": {
+      "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Wood Logs",
+          "Count": 10
+        }
+      ]
+    },
+    "Outputs": {
+      "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Sword",
+          "Count": 1
+        }
+      ]
+    },
+    "CraftingTables": {
+      "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+      "$values": [
+        "Workbench"
+      ]
+    },
+    "Name": "Craft Sword",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib"
+    }
+  },
+  "Player": {
+    "$type": "FactionPrototype, Assembly-CSharp",
+    "WorldName": "Kepler B",
+    "WorldSideName": "Up",
+    "PawnName": "Pawn",
+    "PawnCount": 3,
+    "StartingBase": "Player Starting Base",
+    "StartingInventory": {
+      "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Sword",
+          "Count": 1
+        },
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Bow",
+          "Count": 1
+        },
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Arrows",
+          "Count": 5
+        },
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Pistol",
+          "Count": 1
+        },
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "9mm Bullets",
+          "Count": 10
+        }
+      ]
+    },
+    "Name": "Player",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib"
+    }
+  },
+  "The Assassins": {
+    "$type": "FactionPrototype, Assembly-CSharp",
+    "WorldName": "Kepler B",
+    "WorldSideName": "Up",
+    "PawnName": "Pawn",
+    "PawnCount": 3,
+    "StartingBase": "",
+    "StartingInventory": {
+      "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Sword",
+          "Count": 1
+        }
+      ]
+    },
+    "Name": "The Assassins",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib"
+    }
+  },
+  "Bow": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "Bow",
+    "Size": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": false,
+    "CanClimb": false,
+    "Information": "Used for hunting prey.",
+    "Name": "Bow",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "InventoryPrototype": {
+        "$type": "InventoryPrototype, Assembly-CSharp",
+        "Category": "Weapon",
+        "RootParentName": "Parent",
+        "GroundParentName": "GroundParent"
+      },
+      "TransportPrototype": {
+        "$type": "TransportPrototype, Assembly-CSharp",
+        "TransportActionName": "Haul",
+        "TransportJobVerbPrefix": "Hauling",
+        "TransportIcon": "HaulIcon",
+        "PickupActionName": "Pick Up",
+        "PickupJobVerbPrefix": "Picking Up",
+        "PickupIcon": "PickupIcon",
+        "PickupSound": "PickupSound",
+        "DropSound": "PickupSound"
+      },
+      "RangedWeaponPrototype": {
+        "$type": "RangedWeaponPrototype, Assembly-CSharp",
+        "AttackDistance": 10.0,
+        "AttackSpeedSec": 2.0,
+        "AttackDamage": 25,
+        "AttackAnimationName": "",
+        "PawnAttackAnimationName": "AttackBow",
+        "AttackSound": "BowShootSound",
+        "ProjectileName": "Arrows",
+        "AssociatedSkill": "",
+        "ExperienceGained": 25
+      }
+    }
+  },
+  "Craft Bow": {
+    "$type": "Recipe, Assembly-CSharp",
+    "ActionName": "Craft",
+    "JobVerbPrefix": "Crafting",
+    "CraftingIcon": "CraftIcon",
+    "TimeToCompleteSec": 5,
+    "AssociatedSkill": "",
+    "ExperienceGained": 25,
+    "CraftSound": "CraftSound",
+    "CompleteSound": "CompleteSound",
+    "Inputs": {
+      "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Wood Logs",
+          "Count": 20
+        }
+      ]
+    },
+    "Outputs": {
+      "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Bow",
+          "Count": 1
+        }
+      ]
+    },
+    "CraftingTables": {
+      "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+      "$values": [
+        "Workbench"
+      ]
+    },
+    "Name": "Craft Bow",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib"
+    }
+  },
+  "StockpiledWoodLog": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "StockpiledWoodLog",
+    "Size": [
+      2.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": false,
+    "CanClimb": false,
+    "Information": "",
+    "Name": "StockpiledWoodLog",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "InventoryPrototype": {
+        "$type": "InventoryPrototype, Assembly-CSharp",
+        "Category": "Materials",
+        "RootParentName": "",
+        "GroundParentName": ""
+      }
+    }
+  },
+  "Player Starting Base": {
+    "$type": "Blueprint, Assembly-CSharp",
+    "Midpoint": [
+      95,
+      105,
+      0
+    ],
+    "Nodes": {
+      "$type": "System.Collections.Generic.List`1[[BlueprintNode, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Architect Table",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Workbench",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "Name": "Player Starting Base",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib"
+    }
+  },
+  "Base 1": {
+    "$type": "Blueprint, Assembly-CSharp",
+    "Midpoint": [
+      103,
+      108,
+      0
+    ],
+    "Nodes": {
+      "$type": "System.Collections.Generic.List`1[[BlueprintNode, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            -2,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            -2,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            2,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            -1,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            1,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            2,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            2,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            2,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            -1,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            -2,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            1,
+            -2,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            1,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            0,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            -1,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            -2,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            -2,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            1,
+            -2,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            -2,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            -1,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            1,
+            2,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            2,
+            1
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            2,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            1,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            0,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            -1,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            -2,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            -2,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            2,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            -1,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            -2,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            1,
+            -2,
+            2
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            -1,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            1,
+            -1,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            0,
+            -1,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            -1,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            -1,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            1,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            0,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            2,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            2,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            2,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            1,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            1,
+            0,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            0,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            1,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -2,
+            -2,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            -1,
+            -2,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            0,
+            -2,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            1,
+            -2,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            2,
+            -2,
+            3
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Wooden Door",
+          "IsRotated": false,
+          "Offset": [
+            0,
+            -2,
+            0
+          ]
+        },
+        {
+          "$type": "BlueprintNode, Assembly-CSharp",
+          "EntityName": "Stone Wall",
+          "IsRotated": false,
+          "Offset": [
+            0,
+            -2,
+            2
+          ]
+        }
+      ]
+    },
+    "Name": "Base 1",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib"
+    }
+  },
+  "Arrows": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "Quiver",
+    "Size": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": false,
+    "CanClimb": false,
+    "Information": "",
+    "Name": "Arrows",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "InventoryPrototype": {
+        "$type": "InventoryPrototype, Assembly-CSharp",
+        "Category": "Ammunition",
+        "RootParentName": "Parent",
+        "GroundParentName": "GroundParent"
+      },
+      "TransportPrototype": {
+        "$type": "TransportPrototype, Assembly-CSharp",
+        "TransportActionName": "Haul",
+        "TransportJobVerbPrefix": "Hauling",
+        "TransportIcon": "HaulIcon",
+        "PickupActionName": "Pick Up",
+        "PickupJobVerbPrefix": "Picking Up",
+        "PickupIcon": "PickupIcon",
+        "PickupSound": "PickupSound",
+        "DropSound": "PickupSound"
+      },
+      "ProjectilePrototype": {
+        "$type": "ProjectilePrototype, Assembly-CSharp",
+        "Damage": 25.0,
+        "Speed": 50.0,
+        "MaxDistance": 100.0,
+        "ProjectileModelName": "Arrow",
+        "TargetHitSound": "ArrowHitSound",
+        "ObstacleHitSound": "ArrowMissSound"
+      }
+    }
+  },
+  "Craft Arrows": {
+    "$type": "Recipe, Assembly-CSharp",
+    "ActionName": "Craft",
+    "JobVerbPrefix": "Crafting",
+    "CraftingIcon": "CraftIcon",
+    "TimeToCompleteSec": 5,
+    "AssociatedSkill": "",
+    "ExperienceGained": 25,
+    "CraftSound": "CraftSound",
+    "CompleteSound": "CompleteSound",
+    "Inputs": {
+      "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Wood Logs",
+          "Count": 5
+        }
+      ]
+    },
+    "Outputs": {
+      "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Arrows",
+          "Count": 10
+        }
+      ]
+    },
+    "CraftingTables": {
+      "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+      "$values": [
+        "Workbench"
+      ]
+    },
+    "Name": "Craft Arrows",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib"
+    }
+  },
+  "Pistol": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "Pistol",
+    "Size": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": false,
+    "CanClimb": false,
+    "Information": "Used for close-range defense.",
+    "Name": "Pistol",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "InventoryPrototype": {
+        "$type": "InventoryPrototype, Assembly-CSharp",
+        "Category": "Sidearm",
+        "RootParentName": "Parent",
+        "GroundParentName": "GroundParent"
+      },
+      "TransportPrototype": {
+        "$type": "TransportPrototype, Assembly-CSharp",
+        "TransportActionName": "Haul",
+        "TransportJobVerbPrefix": "Hauling",
+        "TransportIcon": "HaulIcon",
+        "PickupActionName": "Pick Up",
+        "PickupJobVerbPrefix": "Picking Up",
+        "PickupIcon": "PickupIcon",
+        "PickupSound": "PickupSound",
+        "DropSound": "PickupSound"
+      },
+      "RangedWeaponPrototype": {
+        "$type": "RangedWeaponPrototype, Assembly-CSharp",
+        "AttackDistance": 10.0,
+        "AttackSpeedSec": 2.0,
+        "AttackDamage": 25,
+        "AttackAnimationName": "Shoot",
+        "PawnAttackAnimationName": "AttackPistol",
+        "AttackSound": "PistolShootSound",
+        "ProjectileName": "9mm Bullets",
+        "AssociatedSkill": "",
+        "ExperienceGained": 25
+      }
+    }
+  },
+  "Craft Pistol": {
+    "$type": "Recipe, Assembly-CSharp",
+    "ActionName": "Craft",
+    "JobVerbPrefix": "Crafting",
+    "CraftingIcon": "CraftIcon",
+    "TimeToCompleteSec": 5,
+    "AssociatedSkill": "",
+    "ExperienceGained": 25,
+    "CraftSound": "CraftSound",
+    "CompleteSound": "CompleteSound",
+    "Inputs": {
+      "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Wood Logs",
+          "Count": 5
+        }
+      ]
+    },
+    "Outputs": {
+      "$type": "System.Collections.Generic.List`1[[WorkMaterial, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "WorkMaterial, Assembly-CSharp",
+          "Name": "Pistol",
+          "Count": 1
+        }
+      ]
+    },
+    "CraftingTables": {
+      "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+      "$values": [
+        "Workbench"
+      ]
+    },
+    "Name": "Craft Pistol",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib"
+    }
+  },
+  "9mm Bullets": {
+    "$type": "EntityPrototype, Assembly-CSharp",
+    "ModelName": "PistolBullet",
+    "Size": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "IsWalkable": false,
+    "BlocksTravel": false,
+    "CanClimb": false,
+    "Information": "",
+    "Name": "9mm Bullets",
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[PropertyPrototype, Assembly-CSharp]], mscorlib",
+      "ProjectilePrototype": {
+        "$type": "ProjectilePrototype, Assembly-CSharp",
+        "Damage": 25.0,
+        "Speed": 50.0,
+        "MaxDistance": 100.0,
+        "ProjectileModelName": "PistolBullet",
+        "TargetHitSound": "",
+        "ObstacleHitSound": ""
+      },
+      "InventoryPrototype": {
+        "$type": "InventoryPrototype, Assembly-CSharp",
+        "Category": "Ammo",
+        "RootParentName": "",
+        "GroundParentName": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,303 @@
+\doxysection{Camera\+Manager Class Reference}
+\hypertarget{class_camera_manager}{}\label{class_camera_manager}\index{CameraManager@{CameraManager}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_camera_manager_ad43ac80b5fb9b7ffe6b6d23e76337000}{Camera\+Manager}} (\mbox{\hyperlink{class_universe}{Universe}} universe)
+\item 
+void \mbox{\hyperlink{class_camera_manager_a5010f55d95e2b09bf041387388a38ec1}{Start}} ()
+\item 
+void \mbox{\hyperlink{class_camera_manager_a10cfc1f1e06a1ebd569c60b48261a692}{Update}} ()
+\item 
+void \mbox{\hyperlink{class_camera_manager_aaec8b826408cc31dc2674afa2637b5ee}{Update\+Camera\+Directions}} (Vector3 up, Vector3 right, Vector3 forward)
+\begin{DoxyCompactList}\small\item\em Updates the directions of the camera so that we can move the camera in the relative directions when we receive input. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_manager_a0b769d02a40e8c6b97f74c2f02a163f6}{Rotate\+CameraX}} (float f\+XInput)
+\begin{DoxyCompactList}\small\item\em Updates the X Axis rotation of the camera, which controls horizontal movement. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_manager_a9c0bd10689694e0252e10a45009e12c6}{Rotate\+CameraY}} (float f\+YInput)
+\begin{DoxyCompactList}\small\item\em Updates the Y Axis rotation of the camera, which controls vertical movement. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_manager_a361ba2230f9c44e223c76689b2a37e2d}{Move\+Camera\+Up}} ()
+\begin{DoxyCompactList}\small\item\em Moves the camera up based on the move speed. Uses the up direction of the camera, which must be updated beforehand. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_manager_aa01da1975a2c6bbb2824322b9c08363d}{Move\+Camera\+Down}} ()
+\begin{DoxyCompactList}\small\item\em Moves the camera down based on the move speed. Uses the down direction of the camera, which must be updated beforehand. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_manager_aa453aab234a4d0fe4c33be491f71bc94}{Move\+Camera\+Left}} ()
+\begin{DoxyCompactList}\small\item\em Moves the camera left based on the move speed. Uses the left direction of the camera, which must be updated beforehand. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_manager_ad0de4d30d283d4217532df382bbd0cb4}{Move\+Camera\+Right}} ()
+\begin{DoxyCompactList}\small\item\em Moves the camera right based on the move speed. Uses the right direction of the camera, which must be updated beforehand. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_manager_a354eb4f120ab8b92729923c5ef5b5230}{Move\+Camera\+Forward}} ()
+\begin{DoxyCompactList}\small\item\em Moves the camera forward based on the move speed. Uses the forward direction of the camera, which must be updated beforehand. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_manager_a0db870a000aa99e987d51c5c3d82de87}{Move\+Camera\+Backward}} ()
+\begin{DoxyCompactList}\small\item\em Moves the camera backward based on the move speed. Uses the forward direction of the camera, which must be updated beforehand. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+Vector3 \mbox{\hyperlink{class_camera_manager_ac696bc1f65dede23b585f87d66afbb31}{Camera\+Position}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, protected set\mbox{]}}
+\item 
+Vector3 \mbox{\hyperlink{class_camera_manager_aab98ef8432cab3e89f7e69743dc72e89}{Camera\+Rotation}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, protected set\mbox{]}}
+\item 
+bool \mbox{\hyperlink{class_camera_manager_ad4c159347045396590dd17f1b674f906}{Show\+Cursor}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, protected set\mbox{]}}
+\item 
+Vector3 \mbox{\hyperlink{class_camera_manager_adf929570c516d79d6d60c541e263f280}{World\+Camera\+Rotation}}\hspace{0.3cm}{\ttfamily  \mbox{[}get\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Swaps the X Axis and the Y Axis to rotate the camera correctly in world space. It also negates the horizontal rotation so it works correctly in world space. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+readonly \mbox{\hyperlink{class_universe}{Universe}} \mbox{\hyperlink{class_camera_manager_a22dc544eb34b628da3e7b9aef83e9f8e}{Universe}}
+\item 
+Vector3 \mbox{\hyperlink{class_camera_manager_aa06d36f96849da1a10e08f149e4caeee}{Camera\+Up\+Dir}}
+\item 
+Vector3 \mbox{\hyperlink{class_camera_manager_acd46e7553d04b33d0264405099ddff31}{Camera\+Down\+Dir}}
+\item 
+Vector3 \mbox{\hyperlink{class_camera_manager_a1d0eaeca3dd28b42b27f1b5050321df8}{Camera\+Right\+Dir}}
+\item 
+Vector3 \mbox{\hyperlink{class_camera_manager_a81e7cb50bf93bd04f07dc07944a8cf48}{Camera\+Left\+Dir}}
+\item 
+Vector3 \mbox{\hyperlink{class_camera_manager_a5dd104a7dc5cdf862d53e548e8c55b1a}{Camera\+Forward\+Dir}}
+\item 
+Vector3 \mbox{\hyperlink{class_camera_manager_ad78ba62ea7cd82e0b12adbc1a031f0de}{Camera\+Backward\+Dir}}
+\item 
+readonly float \mbox{\hyperlink{class_camera_manager_ab4bb2ff2fd28ebcfb50f727cd383eb65}{Min\+YRotation}} = -\/120.\+0f
+\item 
+readonly float \mbox{\hyperlink{class_camera_manager_a66aa9665142cdadc0807161178485e21}{Max\+YRotation}} = 120.\+0f
+\item 
+readonly float \mbox{\hyperlink{class_camera_manager_ae0501112e7b16fa8c12b515687838462}{Camera\+Move\+Speed}} = 20.\+0f
+\item 
+readonly float \mbox{\hyperlink{class_camera_manager_a8fdb71d6163f2961b0358e0b633e599d}{Camera\+Rotation\+Speed}} = 20.\+0f
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_camera_manager_ad43ac80b5fb9b7ffe6b6d23e76337000}\index{CameraManager@{CameraManager}!CameraManager@{CameraManager}}
+\index{CameraManager@{CameraManager}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{CameraManager()}{CameraManager()}}
+{\footnotesize\ttfamily \label{class_camera_manager_ad43ac80b5fb9b7ffe6b6d23e76337000} 
+Camera\+Manager.\+Camera\+Manager (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_universe}{Universe}}}]{universe}{}\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_camera_manager_a5010f55d95e2b09bf041387388a38ec1}\index{CameraManager@{CameraManager}!Start@{Start}}
+\index{Start@{Start}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{Start()}{Start()}}
+{\footnotesize\ttfamily \label{class_camera_manager_a5010f55d95e2b09bf041387388a38ec1} 
+void Camera\+Manager.\+Start (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_camera_manager_a10cfc1f1e06a1ebd569c60b48261a692}\index{CameraManager@{CameraManager}!Update@{Update}}
+\index{Update@{Update}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{Update()}{Update()}}
+{\footnotesize\ttfamily \label{class_camera_manager_a10cfc1f1e06a1ebd569c60b48261a692} 
+void Camera\+Manager.\+Update (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_camera_manager_aaec8b826408cc31dc2674afa2637b5ee}\index{CameraManager@{CameraManager}!UpdateCameraDirections@{UpdateCameraDirections}}
+\index{UpdateCameraDirections@{UpdateCameraDirections}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{UpdateCameraDirections()}{UpdateCameraDirections()}}
+{\footnotesize\ttfamily \label{class_camera_manager_aaec8b826408cc31dc2674afa2637b5ee} 
+void Camera\+Manager.\+Update\+Camera\+Directions (\begin{DoxyParamCaption}\item[{Vector3}]{up}{, }\item[{Vector3}]{right}{, }\item[{Vector3}]{forward}{}\end{DoxyParamCaption})}
+
+
+
+Updates the directions of the camera so that we can move the camera in the relative directions when we receive input. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em up} & The current up direction of the camera.\\
+\hline
+{\em right} & The current right direction of the camera.\\
+\hline
+{\em forward} & The current forward direction of the camera.\\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_camera_manager_a0b769d02a40e8c6b97f74c2f02a163f6}\index{CameraManager@{CameraManager}!RotateCameraX@{RotateCameraX}}
+\index{RotateCameraX@{RotateCameraX}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{RotateCameraX()}{RotateCameraX()}}
+{\footnotesize\ttfamily \label{class_camera_manager_a0b769d02a40e8c6b97f74c2f02a163f6} 
+void Camera\+Manager.\+Rotate\+CameraX (\begin{DoxyParamCaption}\item[{float}]{f\+XInput}{}\end{DoxyParamCaption})}
+
+
+
+Updates the X Axis rotation of the camera, which controls horizontal movement. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em f\+XInput} & The x input provided by the user.\\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_camera_manager_a9c0bd10689694e0252e10a45009e12c6}\index{CameraManager@{CameraManager}!RotateCameraY@{RotateCameraY}}
+\index{RotateCameraY@{RotateCameraY}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{RotateCameraY()}{RotateCameraY()}}
+{\footnotesize\ttfamily \label{class_camera_manager_a9c0bd10689694e0252e10a45009e12c6} 
+void Camera\+Manager.\+Rotate\+CameraY (\begin{DoxyParamCaption}\item[{float}]{f\+YInput}{}\end{DoxyParamCaption})}
+
+
+
+Updates the Y Axis rotation of the camera, which controls vertical movement. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em f\+YInput} & The y input provided by the user.\\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_camera_manager_a361ba2230f9c44e223c76689b2a37e2d}\index{CameraManager@{CameraManager}!MoveCameraUp@{MoveCameraUp}}
+\index{MoveCameraUp@{MoveCameraUp}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{MoveCameraUp()}{MoveCameraUp()}}
+{\footnotesize\ttfamily \label{class_camera_manager_a361ba2230f9c44e223c76689b2a37e2d} 
+void Camera\+Manager.\+Move\+Camera\+Up (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Moves the camera up based on the move speed. Uses the up direction of the camera, which must be updated beforehand. 
+
+\Hypertarget{class_camera_manager_aa01da1975a2c6bbb2824322b9c08363d}\index{CameraManager@{CameraManager}!MoveCameraDown@{MoveCameraDown}}
+\index{MoveCameraDown@{MoveCameraDown}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{MoveCameraDown()}{MoveCameraDown()}}
+{\footnotesize\ttfamily \label{class_camera_manager_aa01da1975a2c6bbb2824322b9c08363d} 
+void Camera\+Manager.\+Move\+Camera\+Down (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Moves the camera down based on the move speed. Uses the down direction of the camera, which must be updated beforehand. 
+
+\Hypertarget{class_camera_manager_aa453aab234a4d0fe4c33be491f71bc94}\index{CameraManager@{CameraManager}!MoveCameraLeft@{MoveCameraLeft}}
+\index{MoveCameraLeft@{MoveCameraLeft}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{MoveCameraLeft()}{MoveCameraLeft()}}
+{\footnotesize\ttfamily \label{class_camera_manager_aa453aab234a4d0fe4c33be491f71bc94} 
+void Camera\+Manager.\+Move\+Camera\+Left (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Moves the camera left based on the move speed. Uses the left direction of the camera, which must be updated beforehand. 
+
+\Hypertarget{class_camera_manager_ad0de4d30d283d4217532df382bbd0cb4}\index{CameraManager@{CameraManager}!MoveCameraRight@{MoveCameraRight}}
+\index{MoveCameraRight@{MoveCameraRight}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{MoveCameraRight()}{MoveCameraRight()}}
+{\footnotesize\ttfamily \label{class_camera_manager_ad0de4d30d283d4217532df382bbd0cb4} 
+void Camera\+Manager.\+Move\+Camera\+Right (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Moves the camera right based on the move speed. Uses the right direction of the camera, which must be updated beforehand. 
+
+\Hypertarget{class_camera_manager_a354eb4f120ab8b92729923c5ef5b5230}\index{CameraManager@{CameraManager}!MoveCameraForward@{MoveCameraForward}}
+\index{MoveCameraForward@{MoveCameraForward}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{MoveCameraForward()}{MoveCameraForward()}}
+{\footnotesize\ttfamily \label{class_camera_manager_a354eb4f120ab8b92729923c5ef5b5230} 
+void Camera\+Manager.\+Move\+Camera\+Forward (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Moves the camera forward based on the move speed. Uses the forward direction of the camera, which must be updated beforehand. 
+
+\Hypertarget{class_camera_manager_a0db870a000aa99e987d51c5c3d82de87}\index{CameraManager@{CameraManager}!MoveCameraBackward@{MoveCameraBackward}}
+\index{MoveCameraBackward@{MoveCameraBackward}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{MoveCameraBackward()}{MoveCameraBackward()}}
+{\footnotesize\ttfamily \label{class_camera_manager_a0db870a000aa99e987d51c5c3d82de87} 
+void Camera\+Manager.\+Move\+Camera\+Backward (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Moves the camera backward based on the move speed. Uses the forward direction of the camera, which must be updated beforehand. 
+
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_camera_manager_a22dc544eb34b628da3e7b9aef83e9f8e}\index{CameraManager@{CameraManager}!Universe@{Universe}}
+\index{Universe@{Universe}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{Universe}{Universe}}
+{\footnotesize\ttfamily \label{class_camera_manager_a22dc544eb34b628da3e7b9aef83e9f8e} 
+readonly \mbox{\hyperlink{class_universe}{Universe}} Camera\+Manager.\+Universe\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_camera_manager_aa06d36f96849da1a10e08f149e4caeee}\index{CameraManager@{CameraManager}!CameraUpDir@{CameraUpDir}}
+\index{CameraUpDir@{CameraUpDir}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{CameraUpDir}{CameraUpDir}}
+{\footnotesize\ttfamily \label{class_camera_manager_aa06d36f96849da1a10e08f149e4caeee} 
+Vector3 Camera\+Manager.\+Camera\+Up\+Dir\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_camera_manager_acd46e7553d04b33d0264405099ddff31}\index{CameraManager@{CameraManager}!CameraDownDir@{CameraDownDir}}
+\index{CameraDownDir@{CameraDownDir}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{CameraDownDir}{CameraDownDir}}
+{\footnotesize\ttfamily \label{class_camera_manager_acd46e7553d04b33d0264405099ddff31} 
+Vector3 Camera\+Manager.\+Camera\+Down\+Dir\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_camera_manager_a1d0eaeca3dd28b42b27f1b5050321df8}\index{CameraManager@{CameraManager}!CameraRightDir@{CameraRightDir}}
+\index{CameraRightDir@{CameraRightDir}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{CameraRightDir}{CameraRightDir}}
+{\footnotesize\ttfamily \label{class_camera_manager_a1d0eaeca3dd28b42b27f1b5050321df8} 
+Vector3 Camera\+Manager.\+Camera\+Right\+Dir\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_camera_manager_a81e7cb50bf93bd04f07dc07944a8cf48}\index{CameraManager@{CameraManager}!CameraLeftDir@{CameraLeftDir}}
+\index{CameraLeftDir@{CameraLeftDir}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{CameraLeftDir}{CameraLeftDir}}
+{\footnotesize\ttfamily \label{class_camera_manager_a81e7cb50bf93bd04f07dc07944a8cf48} 
+Vector3 Camera\+Manager.\+Camera\+Left\+Dir\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_camera_manager_a5dd104a7dc5cdf862d53e548e8c55b1a}\index{CameraManager@{CameraManager}!CameraForwardDir@{CameraForwardDir}}
+\index{CameraForwardDir@{CameraForwardDir}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{CameraForwardDir}{CameraForwardDir}}
+{\footnotesize\ttfamily \label{class_camera_manager_a5dd104a7dc5cdf862d53e548e8c55b1a} 
+Vector3 Camera\+Manager.\+Camera\+Forward\+Dir\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_camera_manager_ad78ba62ea7cd82e0b12adbc1a031f0de}\index{CameraManager@{CameraManager}!CameraBackwardDir@{CameraBackwardDir}}
+\index{CameraBackwardDir@{CameraBackwardDir}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{CameraBackwardDir}{CameraBackwardDir}}
+{\footnotesize\ttfamily \label{class_camera_manager_ad78ba62ea7cd82e0b12adbc1a031f0de} 
+Vector3 Camera\+Manager.\+Camera\+Backward\+Dir\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_camera_manager_ab4bb2ff2fd28ebcfb50f727cd383eb65}\index{CameraManager@{CameraManager}!MinYRotation@{MinYRotation}}
+\index{MinYRotation@{MinYRotation}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{MinYRotation}{MinYRotation}}
+{\footnotesize\ttfamily \label{class_camera_manager_ab4bb2ff2fd28ebcfb50f727cd383eb65} 
+readonly float Camera\+Manager.\+Min\+YRotation = -\/120.\+0f\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_camera_manager_a66aa9665142cdadc0807161178485e21}\index{CameraManager@{CameraManager}!MaxYRotation@{MaxYRotation}}
+\index{MaxYRotation@{MaxYRotation}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{MaxYRotation}{MaxYRotation}}
+{\footnotesize\ttfamily \label{class_camera_manager_a66aa9665142cdadc0807161178485e21} 
+readonly float Camera\+Manager.\+Max\+YRotation = 120.\+0f\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_camera_manager_ae0501112e7b16fa8c12b515687838462}\index{CameraManager@{CameraManager}!CameraMoveSpeed@{CameraMoveSpeed}}
+\index{CameraMoveSpeed@{CameraMoveSpeed}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{CameraMoveSpeed}{CameraMoveSpeed}}
+{\footnotesize\ttfamily \label{class_camera_manager_ae0501112e7b16fa8c12b515687838462} 
+readonly float Camera\+Manager.\+Camera\+Move\+Speed = 20.\+0f\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_camera_manager_a8fdb71d6163f2961b0358e0b633e599d}\index{CameraManager@{CameraManager}!CameraRotationSpeed@{CameraRotationSpeed}}
+\index{CameraRotationSpeed@{CameraRotationSpeed}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{CameraRotationSpeed}{CameraRotationSpeed}}
+{\footnotesize\ttfamily \label{class_camera_manager_a8fdb71d6163f2961b0358e0b633e599d} 
+readonly float Camera\+Manager.\+Camera\+Rotation\+Speed = 20.\+0f\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+\doxysubsection{Property Documentation}
+\Hypertarget{class_camera_manager_ac696bc1f65dede23b585f87d66afbb31}\index{CameraManager@{CameraManager}!CameraPosition@{CameraPosition}}
+\index{CameraPosition@{CameraPosition}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{CameraPosition}{CameraPosition}}
+{\footnotesize\ttfamily \label{class_camera_manager_ac696bc1f65dede23b585f87d66afbb31} 
+Vector3 Camera\+Manager.\+Camera\+Position\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [protected set]}}
+
+\Hypertarget{class_camera_manager_aab98ef8432cab3e89f7e69743dc72e89}\index{CameraManager@{CameraManager}!CameraRotation@{CameraRotation}}
+\index{CameraRotation@{CameraRotation}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{CameraRotation}{CameraRotation}}
+{\footnotesize\ttfamily \label{class_camera_manager_aab98ef8432cab3e89f7e69743dc72e89} 
+Vector3 Camera\+Manager.\+Camera\+Rotation\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [protected set]}}
+
+\Hypertarget{class_camera_manager_ad4c159347045396590dd17f1b674f906}\index{CameraManager@{CameraManager}!ShowCursor@{ShowCursor}}
+\index{ShowCursor@{ShowCursor}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{ShowCursor}{ShowCursor}}
+{\footnotesize\ttfamily \label{class_camera_manager_ad4c159347045396590dd17f1b674f906} 
+bool Camera\+Manager.\+Show\+Cursor\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [protected set]}}
+
+\Hypertarget{class_camera_manager_adf929570c516d79d6d60c541e263f280}\index{CameraManager@{CameraManager}!WorldCameraRotation@{WorldCameraRotation}}
+\index{WorldCameraRotation@{WorldCameraRotation}!CameraManager@{CameraManager}}
+\doxysubsubsection{\texorpdfstring{WorldCameraRotation}{WorldCameraRotation}}
+{\footnotesize\ttfamily \label{class_camera_manager_adf929570c516d79d6d60c541e263f280} 
+Vector3 Camera\+Manager.\+World\+Camera\+Rotation\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Swaps the X Axis and the Y Axis to rotate the camera correctly in world space. It also negates the horizontal rotation so it works correctly in world space. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+C\+:/\+Projects/\+Condemned/\+Assets/\+Software/\+Main/\mbox{\hyperlink{_camera_manager_8cs}{Camera\+Manager.\+cs}}\end{DoxyCompactItemize}

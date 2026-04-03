@@ -1,0 +1,96 @@
+{
+  "Worlds": {
+    "$type": "System.Collections.Generic.List`1[[Newtonsoft.Json.Linq.JObject, Newtonsoft.Json]], mscorlib",
+    "$values": [
+      {
+        "Name": "Kepler B",
+        "Current Position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Simulated Position": [
+          -1296.76,
+          -1760.41687,
+          0.0
+        ],
+        "Simulated Velocity": [
+          29.638361,
+          -24.50076,
+          0.0
+        ]
+      },
+      {
+        "Name": "Sun",
+        "Current Position": [
+          1304.35352,
+          1780.95129,
+          0.0
+        ],
+        "Simulated Position": [
+          7.593506,
+          20.5344257,
+          0.0
+        ],
+        "Simulated Velocity": [
+          -0.0592768267,
+          0.117001429,
+          0.0
+        ]
+      }
+    ]
+  },
+  "Entity Manager": {
+    "Entities": [
+      {
+        "Name": "Pawn",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Right",
+          "Location": [
+            32,
+            46,
+            0
+          ]
+        }
+      },
+      {
+        "Name": "Pawn",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            5,
+            5,
+            0
+          ]
+        }
+      },
+      {
+        "Name": "Pawn",
+        "Is Rotated": false,
+        "Grid Node": {
+          "Grid Parent Name": "Kepler B",
+          "Grid Face Name": "Up",
+          "Location": [
+            6,
+            44,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  "Player Manager": {
+    "Relative Body": "Kepler B",
+    "Position": [
+      32.69837,
+      43.14804,
+      -19.90121
+    ],
+    "Current Pitch": 63.25,
+    "Current Yaw": -47.7499924
+  }
+}
